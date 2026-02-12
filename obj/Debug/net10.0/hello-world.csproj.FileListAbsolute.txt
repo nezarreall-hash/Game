@@ -1,0 +1,14 @@
+C:\Users\Gebruiker\Desktop\Game\bin\Debug\net10.0\hello-world.exe
+C:\Users\Gebruiker\Desktop\Game\bin\Debug\net10.0\hello-world.deps.json
+C:\Users\Gebruiker\Desktop\Game\bin\Debug\net10.0\hello-world.runtimeconfig.json
+C:\Users\Gebruiker\Desktop\Game\bin\Debug\net10.0\hello-world.dll
+C:\Users\Gebruiker\Desktop\Game\bin\Debug\net10.0\hello-world.pdb
+C:\Users\Gebruiker\Desktop\Game\obj\Debug\net10.0\hello-world.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gebruiker\Desktop\Game\obj\Debug\net10.0\hello-world.AssemblyInfoInputs.cache
+C:\Users\Gebruiker\Desktop\Game\obj\Debug\net10.0\hello-world.AssemblyInfo.cs
+C:\Users\Gebruiker\Desktop\Game\obj\Debug\net10.0\hello-world.csproj.CoreCompileInputs.cache
+C:\Users\Gebruiker\Desktop\Game\obj\Debug\net10.0\hello-world.dll
+C:\Users\Gebruiker\Desktop\Game\obj\Debug\net10.0\refint\hello-world.dll
+C:\Users\Gebruiker\Desktop\Game\obj\Debug\net10.0\hello-world.pdb
+C:\Users\Gebruiker\Desktop\Game\obj\Debug\net10.0\hello-world.genruntimeconfig.cache
+C:\Users\Gebruiker\Desktop\Game\obj\Debug\net10.0\ref\hello-world.dll
